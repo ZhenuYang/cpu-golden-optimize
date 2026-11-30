@@ -1,0 +1,4 @@
+interface:
+  display_name: "ATK CPU 标杆优化"
+  short_description: "用真实 ATK 命令定位时间和内存开销，交付能在实际工作进程自动生效的优化"
+  default_prompt: "请使用 $cpu-golden-optimize 根据当前算子的真实 ATK 基线查找相关经验，同时研究耗时与峰值内存，并用原 ATK 命令验证。"
